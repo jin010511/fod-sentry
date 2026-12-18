@@ -1,5 +1,7 @@
 # FOD-SENTRY — 활주로 이물질 자동 판정 (2027 Superb AI × BDAI Vision AI 해커톤)
 
+**라이브 데모**: https://jin010511.github.io/fod-sentry/ — 사진 없이도 **샘플 3장으로 체험** 버튼으로 바로 확인할 수 있습니다.
+
 ## 이 폴더가 담는 것
 
 | 경로 | 내용 |
