@@ -1,0 +1,54 @@
+{
+  "model": "YOLOv8n fine-tuned · 384px · ONNX · CPU 학습(샌드박스) · iter 5,200 · test 600장 · mAP@0.5 0.420",
+  "split": "test",
+  "images": 600,
+  "conf_threshold": 0.35,
+  "iou_threshold": 0.5,
+  "mAP50": 0.42,
+  "classes": [
+    {
+      "name": "metal_fastener",
+      "ap50": 0.199,
+      "recall": 0.202,
+      "gt": 208,
+      "det": 44
+    },
+    {
+      "name": "metal_object",
+      "ap50": 0.451,
+      "recall": 0.769,
+      "gt": 52,
+      "det": 113
+    },
+    {
+      "name": "tool",
+      "ap50": 0.858,
+      "recall": 0.899,
+      "gt": 178,
+      "det": 221
+    },
+    {
+      "name": "plastic_debris",
+      "ap50": 0.272,
+      "recall": 0.351,
+      "gt": 151,
+      "det": 83
+    },
+    {
+      "name": "natural",
+      "ap50": 0.323,
+      "recall": 0.481,
+      "gt": 27,
+      "det": 32
+    }
+  ],
+  "summary": "활주로·유도로 FOD 5개 위험군 검출기입니다. 공식 test 600장(학습 미사용)에서 mAP@0.5 = 0.420, 이미지 단위 '무엇이든 1개 이상 탐지' 재현율 = 0.487입니다.",
+  "limitations": [
+    "학습은 GPU 없이 3코어 CPU 샌드박스에서 4,000 iteration만 수행했습니다. 운영 수준 성능이 아니며, 본선용 모델은 Superb AI 플랫폼/Colab에서 재학습합니다.",
+    "FOD-A는 300×300 단일 공항·UAV/휴대 카메라 촬영 데이터입니다. 국내 공항 노면과 조도·색이 다를 수 있습니다.",
+    "학습에 없는 물체(새, 얼음, 고무 잔해 등)는 탐지하지 못합니다.",
+    "저조도 이미지 비율이 test에서 0.0%로 낮아, 야간 성능은 이 지표로 검증되지 않았습니다(추가 야간 촬영 필요).",
+    "위험 점수·조치 판정은 규칙 기반이며, 실제 폐쇄 결정을 대체하지 않습니다."
+  ],
+  "provenance": "데이터: FOD-A v2.1 Pascal VOC (Munyer, Huang, Huang, Zhong, 2021; github.com/FOD-UNOmaha/FOD-data, MIT). 33,793장 중 dHash 중복 제거·클래스 균형으로 3,000장을 선별해 5개 위험군으로 재분류. 모델: YOLOv8n 파인튜닝 → ONNX(opset 12, 320×320), 브라우저 WASM 추론."
+}
