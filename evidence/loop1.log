@@ -1,0 +1,31 @@
+[34m[1mtrain: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 15.3±1.9 MB/s, size: 11.5 KB)
+[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train... 118 images, 0 backgrounds, 0 corrupt: 4% ╸─────────── 118/2547 349.5it/s 0.1s<7.0s[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train... 229 images, 0 backgrounds, 0 corrupt: 8% ━─────────── 229/2547 576.0it/s 0.2s<4.0s[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train... 353 images, 0 backgrounds, 0 corrupt: 13% ━╸────────── 353/2547 774.9it/s 0.3s<2.8s[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train... 491 images, 0 backgrounds, 0 corrupt: 19% ━━────────── 491/2547 956.3it/s 0.4s<2.2s[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train... 626 images, 0 backgrounds, 0 corrupt: 24% ━━╸───────── 626/2547 1.1Kit/s 0.5s<1.8s[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train... 769 images, 0 backgrounds, 0 corrupt: 30% ━━━╸──────── 769/2547 1.2Kit/s 0.6s<1.5s[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train... 895 images, 0 backgrounds, 0 corrupt: 35% ━━━━──────── 895/2547 1.2Kit/s 0.7s<1.4s[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train... 1036 images, 0 backgrounds, 0 corrupt: 40% ━━━━╸─────── 1036/2547 1.3Kit/s 0.8s<1.2s[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train... 1183 images, 0 backgrounds, 0 corrupt: 46% ━━━━━╸────── 1183/2547 1.3Kit/s 0.9s<1.0s[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train... 1328 images, 0 backgrounds, 0 corrupt: 52% ━━━━━━────── 1328/2547 1.4Kit/s 1.0s<0.9s[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train... 1371 images, 0 backgrounds, 0 corrupt: 53% ━━━━━━────── 1371/2547 1.0Kit/s 1.1s<1.1s[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train... 1498 images, 0 backgrounds, 0 corrupt: 58% ━━━━━━━───── 1498/2547 1.1Kit/s 1.2s<0.9s[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train... 1500 images, 0 backgrounds, 0 corrupt: 58% ━━━━━━━───── 1500/2547 782.4it/s 1.3s<1.3s[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train... 1602 images, 0 backgrounds, 0 corrupt: 62% ━━━━━━━╸──── 1602/2547 701.6it/s 1.5s<1.3s[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train... 1720 images, 0 backgrounds, 0 corrupt: 67% ━━━━━━━━──── 1720/2547 844.2it/s 1.6s<1.0s[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train... 1721 images, 0 backgrounds, 0 corrupt: 67% ━━━━━━━━──── 1721/2547 593.8it/s 1.7s<1.4s[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train... 1851 images, 0 backgrounds, 0 corrupt: 72% ━━━━━━━━╸─── 1851/2547 801.9it/s 1.8s<0.9s[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train... 1852 images, 0 backgrounds, 0 corrupt: 72% ━━━━━━━━╸─── 1852/2547 564.3it/s 1.9s<1.2s[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train... 1981 images, 0 backgrounds, 0 corrupt: 77% ━━━━━━━━━─── 1981/2547 779.4it/s 2.0s<0.7s[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train... 1983 images, 0 backgrounds, 0 corrupt: 77% ━━━━━━━━━─── 1983/2547 551.5it/s 2.2s<1.0s[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train... 2101 images, 0 backgrounds, 0 corrupt: 82% ━━━━━━━━━╸── 2101/2547 735.7it/s 2.3s<0.6s[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train... 2114 images, 0 backgrounds, 0 corrupt: 82% ━━━━━━━━━╸── 2114/2547 550.4it/s 2.4s<0.8s[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train... 2221 images, 0 backgrounds, 0 corrupt: 87% ━━━━━━━━━━── 2221/2547 705.3it/s 2.5s<0.5s[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train... 2232 images, 0 backgrounds, 0 corrupt: 87% ━━━━━━━━━━╸─ 2232/2547 523.1it/s 2.6s<0.6s[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train... 2350 images, 0 backgrounds, 0 corrupt: 92% ━━━━━━━━━━━─ 2350/2547 547.2it/s 2.8s<0.4s[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train... 2465 images, 0 backgrounds, 0 corrupt: 96% ━━━━━━━━━━━╸ 2465/2547 566.1it/s 3.0s<0.1s[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train... 2547 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 2547/2547 842.0it/s 3.0s
+[34m[1mtrain: [0mNew cache created: data/ds_fod/labels/train.cache
+Traceback (most recent call last):
+  File "/workspace/contest-board/projects/superb-bdai-vision-2027/src/train_loop.py", line 87, in <module>
+    loss, _ = model.loss(batch, preds)
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.venv-yolo/lib/python3.12/site-packages/ultralytics/nn/tasks.py", line 472, in loss
+    return self.criterion(preds, batch)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.venv-yolo/lib/python3.12/site-packages/ultralytics/utils/loss.py", line 504, in __call__
+    return self.loss(self.parse_output(preds), batch)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.venv-yolo/lib/python3.12/site-packages/ultralytics/utils/loss.py", line 511, in loss
+    loss, loss_detach = self.get_assigned_targets_and_loss(preds, batch)[1:]
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.venv-yolo/lib/python3.12/site-packages/ultralytics/utils/loss.py", line 465, in get_assigned_targets_and_loss
+    bce_loss = self.bce(pred_scores, target_scores.to(dtype))  # (bs, num_anchors, nc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.venv-yolo/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.venv-yolo/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.venv-yolo/lib/python3.12/site-packages/torch/nn/modules/loss.py", line 821, in forward
+    return F.binary_cross_entropy_with_logits(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.venv-yolo/lib/python3.12/site-packages/torch/nn/functional.py", line 3639, in binary_cross_entropy_with_logits
+    raise ValueError(
+ValueError: Target size (torch.Size([8, 2100, 5])) must be the same as input size (torch.Size([8, 33600, 5]))

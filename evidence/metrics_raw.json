@@ -1,0 +1,52 @@
+{
+  "model": "YOLOv8n fine-tuned · 384px · ONNX · CPU 학습(샌드박스)",
+  "split": "test",
+  "images": 600,
+  "conf_threshold": 0.35,
+  "iou_threshold": 0.5,
+  "mAP50": 0.42,
+  "mean_luminance": 163.3,
+  "dark_image_ratio": 0.0,
+  "recall_any_dark": 0.0,
+  "recall_any_normal": 0.487,
+  "classes": [
+    {
+      "name": "metal_fastener",
+      "ap50": 0.199,
+      "recall": 0.202,
+      "gt": 208,
+      "det": 44
+    },
+    {
+      "name": "metal_object",
+      "ap50": 0.451,
+      "recall": 0.769,
+      "gt": 52,
+      "det": 113
+    },
+    {
+      "name": "tool",
+      "ap50": 0.858,
+      "recall": 0.899,
+      "gt": 178,
+      "det": 221
+    },
+    {
+      "name": "plastic_debris",
+      "ap50": 0.272,
+      "recall": 0.351,
+      "gt": 151,
+      "det": 83
+    },
+    {
+      "name": "natural",
+      "ap50": 0.323,
+      "recall": 0.481,
+      "gt": 27,
+      "det": 32
+    }
+  ],
+  "summary": "",
+  "limitations": [],
+  "provenance": ""
+}

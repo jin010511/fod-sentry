@@ -1,0 +1,27 @@
+# Raw / derived datasets — too large for git. Rebuild with the steps in README.md.
+data/foda/
+data/ds_fod/
+data/*.zip
+data/*.pt
+
+# Training checkpoints and training-run state
+runs/
+*.pt
+*.pth
+
+# Intermediate arrays from parity checks (re-create with src/make_parity.py)
+evidence/artifacts/
+evidence/*.npy
+*.npy
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Personal working notes (contains account details; kept out of the public repo)
+docs/09-진규님-할일.md
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp

@@ -1,0 +1,6 @@
+[34m[1mtrain: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 14.3±2.2 MB/s, size: 11.3 KB)
+[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train.cache... 2547 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 2547/2547 445.1Mit/s 0.0s
+Overriding model.yaml nc=80 with nc=5
+COCO weights transferred: 319/355 tensors
+iter 100/2400 loss 57.748 lr 0.0100 0.345s/it
+CHUNK_OK iter=100 total=2400 secs=35

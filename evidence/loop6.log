@@ -1,0 +1,6 @@
+[34m[1mtrain: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 12.6±2.7 MB/s, size: 10.5 KB)
+[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train.cache... 2547 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 2547/2547 464.5Mit/s 0.0s
+RESUME iter=320
+iter 400/2400 loss 59.935 lr 0.0093 0.353s/it
+iter 500/2400 loss 49.693 lr 0.0090 0.336s/it
+CHUNK_OK iter=540 total=2400 secs=73

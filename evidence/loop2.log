@@ -1,0 +1,21 @@
+[34m[1mtrain: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 20.8±4.0 MB/s, size: 13.7 KB)
+[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train.cache... 2547 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 2547/2547 445.1Mit/s 0.0s
+Overriding model.yaml nc=80 with nc=5
+COCO weights transferred: 319/355 tensors
+Traceback (most recent call last):
+  File "/workspace/contest-board/projects/superb-bdai-vision-2027/src/train_loop.py", line 90, in <module>
+    loss, _ = model.loss(batch)
+              ^^^^^^^^^^^^^^^^^
+  File "/workspace/.venv-yolo/lib/python3.12/site-packages/ultralytics/nn/tasks.py", line 472, in loss
+    return self.criterion(preds, batch)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.venv-yolo/lib/python3.12/site-packages/ultralytics/utils/loss.py", line 504, in __call__
+    return self.loss(self.parse_output(preds), batch)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.venv-yolo/lib/python3.12/site-packages/ultralytics/utils/loss.py", line 511, in loss
+    loss, loss_detach = self.get_assigned_targets_and_loss(preds, batch)[1:]
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.venv-yolo/lib/python3.12/site-packages/ultralytics/utils/loss.py", line 483, in get_assigned_targets_and_loss
+    loss[0].mul_(self.hyp.box)  # box gain
+                 ^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'box'

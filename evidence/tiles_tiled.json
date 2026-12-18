@@ -1,0 +1,38 @@
+{
+  "tiled": true,
+  "images": 300,
+  "recall_any": 0.323,
+  "classes": [
+    {
+      "name": "metal_fastener",
+      "ap50": 0.066,
+      "recall": 0.073,
+      "gt": 124
+    },
+    {
+      "name": "metal_object",
+      "ap50": 0.19,
+      "recall": 0.343,
+      "gt": 35
+    },
+    {
+      "name": "tool",
+      "ap50": 0.643,
+      "recall": 0.728,
+      "gt": 92
+    },
+    {
+      "name": "plastic_debris",
+      "ap50": 0.156,
+      "recall": 0.169,
+      "gt": 65
+    },
+    {
+      "name": "natural",
+      "ap50": 0.0,
+      "recall": 0.0,
+      "gt": 0
+    }
+  ],
+  "mAP50": 0.211
+}

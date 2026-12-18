@@ -1,0 +1,41 @@
+{
+  "images": 200,
+  "gt_total": 216,
+  "matched": 166,
+  "missed": 50,
+  "recall_box": 0.769,
+  "missed_by_size": {
+    "tiny(<16px)": 16,
+    "small(16-32px)": 19,
+    "medium(>32px)": 15
+  },
+  "confusion": {
+    "metal_fastener": {
+      "metal_fastener": 29,
+      "metal_object": 3,
+      "tool": 2,
+      "plastic_debris": 1
+    },
+    "metal_object": {
+      "metal_object": 9,
+      "tool": 2
+    },
+    "tool": {
+      "tool": 77
+    },
+    "plastic_debris": {
+      "metal_object": 2,
+      "tool": 2,
+      "plastic_debris": 32,
+      "natural": 7
+    },
+    "natural": {}
+  },
+  "false_positives": {
+    "metal_fastener": 0,
+    "metal_object": 0,
+    "tool": 1,
+    "plastic_debris": 1,
+    "natural": 0
+  }
+}

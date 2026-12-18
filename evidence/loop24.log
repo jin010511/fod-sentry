@@ -1,0 +1,7 @@
+WARNING ⚠️ [34m[1mtrain: [0mSlow image access detected (ping: 0.0±0.0 ms, read: 23.8±5.5 MB/s, size: 16.9 KB). Use local storage instead of remote/mounted storage for better performance. See https://docs.ultralytics.com/guides/model-training-tips
+[K[34m[1mtrain: [0mScanning data/ds_fod/labels/train.cache... 2547 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 2547/2547 368.4Mit/s 0.0s
+RESUME iter=4900
+iter 5000/5200 loss 19.063 lr 0.0000 0.319s/it
+iter 5100/5200 loss 21.392 lr 0.0000 0.317s/it
+iter 5200/5200 loss 26.253 lr 0.0000 0.318s/it
+CHUNK_OK iter=5200 total=5200 secs=95

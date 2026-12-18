@@ -1,0 +1,19 @@
+{
+  "source_images_total": 33793,
+  "trainval_pool": 25345,
+  "scanned_with_boxes": 7726,
+  "kept_after_dedupe_and_cap": 3000,
+  "train": 2550,
+  "val": 450,
+  "test": 600,
+  "per_group_train_dominant": {
+    "tool": 700,
+    "plastic_debris": 700,
+    "natural": 326,
+    "metal_fastener": 700,
+    "metal_object": 574
+  },
+  "boxes_train": 2619,
+  "boxes_val": 459,
+  "boxes_test": 616
+}

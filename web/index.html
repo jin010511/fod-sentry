@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>FOD-SENTRY · 활주로 이물질 자동 판정</title>
+<meta name="description" content="활주로·유도로 점검 사진에서 FOD를 찾아 폐쇄·회수·모니터링을 판정하는 웹 서비스" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="mark" aria-hidden="true">◎</span>
+    <div>
+      <h1>FOD-SENTRY</h1>
+      <p class="tag">활주로 이물질 자동 판정 · 점검 사진 → 조치 판정</p>
+    </div>
+  </div>
+  <button id="btnAbout" class="ghost" type="button">모델 · 데이터 정보</button>
+</header>
+
+<main>
+  <section class="intro">
+    <div class="intro-text">
+      <h2>점검 사진을 올리면,<br />"폐쇄할지 · 회수반을 보낼지 · 지켜볼지"를 판정합니다.</h2>
+      <p>
+        활주로·유도로 FOD(이물질)는 엔진 흡입과 타이어 손상으로 이어집니다. 이 화면은 촬영 사진에서
+        금속 체결류·공구·플라스틱·자연물을 찾아 <strong>위험군 × 크기 × 검출 신뢰도 × 촬영 품질</strong>로
+        위험 점수를 계산하고, 조치 등급과 작업지시서(CSV)를 만듭니다.
+        최종 폐쇄 판단은 운영자가 합니다.
+      </p>
+    </div>
+    <div class="livebar" id="livebar" hidden>
+      <div><span class="num" id="cntNow">0</span><span class="lbl">즉시 폐쇄·회수</span></div>
+      <div><span class="num" id="cntSend">0</span><span class="lbl">회수 출동</span></div>
+      <div><span class="num" id="cntWatch">0</span><span class="lbl">모니터링</span></div>
+      <div><span class="num" id="cntImg">0</span><span class="lbl">검사 이미지</span></div>
+    </div>
+  </section>
+
+  <section class="drop" id="drop" tabindex="0" role="button"
+           aria-label="점검 사진을 끌어다 놓거나 눌러서 선택">
+    <input id="file" type="file" accept="image/*" multiple hidden />
+    <div class="drop-inner">
+      <div class="drop-icon" aria-hidden="true">⇪</div>
+      <p class="drop-title">점검 사진을 끌어다 놓거나 눌러서 선택</p>
+      <p class="drop-sub">JPG · PNG · 최대 20장 · 사진은 서버로 전송되지 않고 이 브라우저에서만 처리됩니다</p>
+    </div>
+  </section>
+
+  <div class="toolbar">
+    <div class="status" id="status" role="status">모델을 불러오는 중…</div>
+    <div class="actions">
+      <label class="thr">판정 임계값
+        <input id="thr" type="range" min="0.1" max="0.9" step="0.05" value="0.35" />
+        <output id="thrOut">0.35</output>
+      </label>
+      <button id="btnSample" class="ghost" type="button">샘플 3장으로 체험</button>
+      <button id="btnCsv" class="solid" type="button" disabled>작업지시서 CSV</button>
+      <button id="btnClear" class="ghost" type="button" disabled>비우기</button>
+    </div>
+  </div>
+
+  <section id="results" class="results" aria-live="polite"></section>
+
+  <section class="howto">
+    <h3>판정 규칙 (화면에 그대로 공개)</h3>
+    <ol>
+      <li><b>위험 점수</b> = 위험군 가중치(금속 체결류 5 · 금속 부품/공구 4 · 플라스틱 3 · 자연물 2)
+        × 크기 계수(화면 면적비 &lt;0.5% → 0.8 · &lt;2% → 1.0 · ≥2% → 1.2)
+        × 신뢰도 계수(0.35~0.6 → 0.9 · 그 이상 → 1.0)
+        × 촬영 품질 계수(양호 1.0 · 저조도 0.85 · 흐림 0.7).</li>
+      <li><b>조치</b>: 4.0 이상 → <b>즉시 폐쇄·회수</b>, 2.5 이상 → <b>회수 출동</b>, 그 외 → <b>모니터링</b>.</li>
+      <li>같은 이미지에서 여러 물체가 탐지되면 <b>가장 높은 점수</b>가 그 사진의 판정이 됩니다.</li>
+    </ol>
+  </section>
+</main>
+
+<footer class="foot">
+  <p id="footModel">모델: 불러오는 중</p>
+  <p id="footData">데이터: FOD-A v2.1 (Munyer et al., 2021, MIT) · 300×300 · 위험군 5종으로 재분류</p>
+  <p class="warn">이 결과는 점검 보조 자료입니다. 최종 조치(활주로 폐쇄 포함)는 공항 운영 절차와 운영자 판단에 따릅니다.</p>
+</footer>
+
+<dialog id="about">
+  <form method="dialog">
+    <h2>모델 · 데이터 정보</h2>
+    <div id="aboutBody">불러오는 중…</div>
+    <button class="solid" type="submit">닫기</button>
+  </form>
+</dialog>
+
+<script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.19.2/dist/ort.min.js"></script>
+<script src="fod-core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
